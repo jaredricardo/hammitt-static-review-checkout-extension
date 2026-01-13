@@ -100,7 +100,12 @@ function Extension() {
       </BlockStack>
       
       <BlockStack cornerRadius="base" border="base" padding="base" background="subdued">
-        <Image source="https://cdn.shopify.com/s/files/1/0661/5963/files/5_star.svg?v=1758778481" />
+        <Image 
+          source="https://cdn.shopify.com/s/files/1/0661/5963/files/5_star.svg?v=1758778481" 
+          accessibilityDescription="Review Stars"
+          aspectRatio={18/1}
+
+        />
         <TextBlock>{translate("customerReview")}</TextBlock>
         <TextBlock emphasis="bold">Alanna C</TextBlock>
       </BlockStack>
